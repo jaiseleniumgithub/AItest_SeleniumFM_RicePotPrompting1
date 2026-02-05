@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T19:38:48 IST" name="Salesforce Login Test Suite" finished-at="2026-02-05T19:38:58 IST" duration-ms="10838">
+    <groups>
+    </groups>
+    <test started-at="2026-02-05T19:38:48 IST" name="Valid Login Tests" finished-at="2026-02-05T19:38:51 IST" duration-ms="3366">
+      <class name="com.salesforce.tests.ValidLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.salesforce.tests.ValidLoginTest@5f058f00]" started-at="2026-02-05T19:38:48 IST" name="setup" finished-at="2026-02-05T19:38:50 IST" duration-ms="2386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginPageElementsDisplayed()[pri:1, instance:com.salesforce.tests.ValidLoginTest@5f058f00]" started-at="2026-02-05T19:38:50 IST" name="verifyLoginPageElementsDisplayed" finished-at="2026-02-05T19:38:50 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageElementsDisplayed -->
+        <test-method signature="verifyLoginWithValidCredentials()[pri:2, instance:com.salesforce.tests.ValidLoginTest@5f058f00]" started-at="2026-02-05T19:38:50 IST" name="verifyLoginWithValidCredentials" finished-at="2026-02-05T19:38:50 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithValidCredentials -->
+        <test-method signature="verifyLoginWithRememberMeEnabled()[pri:3, instance:com.salesforce.tests.ValidLoginTest@5f058f00]" started-at="2026-02-05T19:38:50 IST" name="verifyLoginWithRememberMeEnabled" finished-at="2026-02-05T19:38:51 IST" duration-ms="480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithRememberMeEnabled -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.salesforce.tests.ValidLoginTest@5f058f00]" started-at="2026-02-05T19:38:51 IST" name="teardown" finished-at="2026-02-05T19:38:51 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.salesforce.tests.ValidLoginTest -->
+    </test> <!-- Valid Login Tests -->
+    <test started-at="2026-02-05T19:38:51 IST" name="Invalid Login Tests" finished-at="2026-02-05T19:38:58 IST" duration-ms="7463">
+      <class name="com.salesforce.tests.InvalidLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:51 IST" name="setup" finished-at="2026-02-05T19:38:53 IST" duration-ms="2064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginWithInvalidUsername()[pri:1, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:53 IST" name="verifyLoginWithInvalidUsername" finished-at="2026-02-05T19:38:54 IST" duration-ms="509" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidUsername -->
+        <test-method signature="verifyLoginWithInvalidPassword()[pri:2, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:54 IST" name="verifyLoginWithInvalidPassword" finished-at="2026-02-05T19:38:54 IST" duration-ms="671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidPassword -->
+        <test-method signature="verifyLoginWithEmptyUsername()[pri:3, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:54 IST" name="verifyLoginWithEmptyUsername" finished-at="2026-02-05T19:38:55 IST" duration-ms="669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithEmptyUsername -->
+        <test-method signature="verifyLoginWithEmptyPassword()[pri:4, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:55 IST" name="verifyLoginWithEmptyPassword" finished-at="2026-02-05T19:38:56 IST" duration-ms="728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithEmptyPassword -->
+        <test-method signature="verifyLoginWithEmptyCredentials()[pri:5, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:56 IST" name="verifyLoginWithEmptyCredentials" finished-at="2026-02-05T19:38:56 IST" duration-ms="665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithEmptyCredentials -->
+        <test-method signature="verifyLoginWithInvalidEmailFormat()[pri:6, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:56 IST" name="verifyLoginWithInvalidEmailFormat" finished-at="2026-02-05T19:38:57 IST" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidEmailFormat -->
+        <test-method signature="verifyLoginWithSQLInjection()[pri:7, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:57 IST" name="verifyLoginWithSQLInjection" finished-at="2026-02-05T19:38:58 IST" duration-ms="652" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithSQLInjection -->
+        <test-method signature="verifyLoginWithSpecialCharacters()[pri:8, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:58 IST" name="verifyLoginWithSpecialCharacters" finished-at="2026-02-05T19:38:58 IST" duration-ms="756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithSpecialCharacters -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.salesforce.tests.InvalidLoginTest@5876a9af]" started-at="2026-02-05T19:38:58 IST" name="teardown" finished-at="2026-02-05T19:38:58 IST" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.salesforce.tests.InvalidLoginTest -->
+    </test> <!-- Invalid Login Tests -->
+  </suite> <!-- Salesforce Login Test Suite -->
+</testng-results>
